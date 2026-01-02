@@ -1,0 +1,1 @@
+{"version":3,"file":"trade-event.dto.d.ts","sourceRoot":"","sources":["../../../src/api/dto/trade-event.dto.ts"],"names":[],"mappings":"AAAA,qBAAa,aAAa;IACxB,OAAO,EAAG,MAAM,CAAC;IACjB,KAAK,EAAG,MAAM,CAAC;IACf,QAAQ,EAAG,MAAM,CAAC;IAClB,UAAU,EAAG,MAAM,CAAC;IACpB,WAAW,EAAG,MAAM,CAAC;IACrB,OAAO,EAAG,MAAM,CAAC;IACjB,QAAQ,EAAG,MAAM,CAAC;IAClB,SAAS,EAAG,MAAM,CAAC;CACpB"}

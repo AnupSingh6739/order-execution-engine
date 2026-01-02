@@ -1,0 +1,1 @@
+{"version":3,"file":"trade.gateway.d.ts","sourceRoot":"","sources":["../../src/ws/trade.gateway.ts"],"names":[],"mappings":"AAIA,OAAO,EAAE,MAAM,EAAE,MAAM,WAAW,CAAC;AACnC,OAAO,EAAE,KAAK,EAAE,MAAM,gBAAgB,CAAC;AAEvC,qBACa,YAAY;IAEvB,MAAM,EAAG,MAAM,CAAC;IAEhB,UAAU,CAAC,MAAM,EAAE,KAAK,EAAE;CAc3B"}
